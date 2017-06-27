@@ -10,7 +10,7 @@
 ~$ sudo apt-get install python-pip
 输入pip -V检查是否安装成功
 * 安装PyCharm
-[链接：](https://zhidao.baidu.com/question/1948839672470397308)cd到Downloads/pycharm-community-3.4.1/bin/目录，执行./pycharm.sh。询问是否导入settings，选择不导入->OK.
+go to (https://www.jetbrains.com/pycharm/download/#section=linux) 选择community版本下载，把下载包放到某个文件夹下面，如Downloads，输入cd+Downloads/pycharm-community-3.4.1/bin/目录，解压文件，执行./pycharm.sh。
 ##  四、VMware共享文件夹
 * 启动以后，单击VMware上面菜单栏中的虚拟机——VMware tool。
 * 右击VMware tool安装包，有一个解压的选项，单击——选择路径然后新建一个文件夹——解压即可。使用命令也很简单。
