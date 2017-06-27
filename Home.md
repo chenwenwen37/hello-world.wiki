@@ -73,7 +73,7 @@ Exec="/XXX/pycharm-community-3.4.1/bin/pycharm.sh" %f
 Icon=/XXX/pycharm-community-3.4.1/bin/pycharm.png
 Terminal=pycharm
 Categories=Pycharm;
-### 四、共享文件夹
+# 四、共享文件夹
 ## VMware共享文件夹
 * 启动以后，单击VMware上面菜单栏中的虚拟机——VMware tool。
 * 右击VMware tool安装包，有一个解压的选项，单击——选择路径然后新建一个文件夹——解压即可。使用命令也很简单。
