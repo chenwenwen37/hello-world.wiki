@@ -10,23 +10,7 @@
 ~$ sudo apt-get install python-pip
 输入pip -V检查是否安装成功
 * 安装PyCharm
-（1）cd到Downloads/pycharm-community-3.4.1/bin/目录，执行./pycharm.sh。询问是否导入settings，选择不导入->OK.
-6. 设置Ubuntu下Pycharm的快捷启动方式
-在Ubuntu下，每次都要找到 pycharm.sh所在的文件夹，执行./pycharm.sh，非常麻烦。最好能创建一个快捷方式。【7】
-Ubuntu的快捷方式都放在/usr/share/applications，首先在该目录下创建一个Pycharm.desktop
-$ sudo gedit /usr/share/applications/Pycharm.desktop
-
-然后输入以下内容，注意Exec和Icon需要找到正确的路径
-
-[Desktop Entry]
-Type=Application
-Name=Pycharm
-GenericName=Pycharm3
-Comment=Pycharm3:The Python IDE
-Exec="/XXX/pycharm-community-3.4.1/bin/pycharm.sh" %f
-Icon=/XXX/pycharm-community-3.4.1/bin/pycharm.png
-Terminal=pycharm
-Categories=Pycharm;
+[链接：](https://zhidao.baidu.com/question/1948839672470397308)cd到Downloads/pycharm-community-3.4.1/bin/目录，执行./pycharm.sh。询问是否导入settings，选择不导入->OK.
 ##  四、共享文件夹
 ###  VMware共享文件夹
 * 启动以后，单击VMware上面菜单栏中的虚拟机——VMware tool。
