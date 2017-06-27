@@ -9,29 +9,7 @@
 * pip是python的包管理工具，Python 2.7默认带有pip 8.1.1 也可以通过输入
 ~$ sudo apt-get install python-pip
 输入pip -V检查是否安装成功
-
-我使用该command后，在Terminal中运行 echo $JAVA_HOME，没有任何输出。看来是没起什么作用。有可能是在一开始配置完repository后，安装时使用该条命令，可以以后尝试一下。
-UPDATED: 使用 sudo apt-get install oracle-java8-set-default，测试echo $JAVA_HOME，仍然是没有$JAVA_HOME环境变量的。还是需要手动设置。
-由于一些程序在运行时可能默认需要 $JAVA_HOME 环境变量，因此还是需要设置一下环境变量的。
- 
-4. 配置$JAVA_HOME 环境变量
-参考【4】中 Setting the "JAVA_HOME" environment variable 一节进行设置。
-（1）Find out the path of your Java installation:
-sudo update-alternatives --config java
-
-
-（2）编辑/etc/environment文件
-sudo nano /etc/environment
-复制上面的路径 /usr/lib/jvm/java-8-oracle，添加如下一行
-JAVA_HOME="/usr/lib/jvm/java-8-oracle"
-
-（3） Reload该文件，使之立即生效，而不必注销并重新登录
-source /etc/environment
-
-（4）使用下面的命令测试
-echo $JAVA_HOME
-会输出刚才所设置的路径 /usr/lib/jvm/java-8-oracle。
-5. 再次安装PyCharm
+* 安装PyCharm
 （1）cd到Downloads/pycharm-community-3.4.1/bin/目录，执行./pycharm.sh。询问是否导入settings，选择不导入->OK.
 6. 设置Ubuntu下Pycharm的快捷启动方式
 在Ubuntu下，每次都要找到 pycharm.sh所在的文件夹，执行./pycharm.sh，非常麻烦。最好能创建一个快捷方式。【7】
