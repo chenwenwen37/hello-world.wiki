@@ -4,35 +4,11 @@
 
 ##  二、ubuntu安装
 * ubuntu安装包下载地址：http://releases.ubuntu.com/16.04.1/下载ubuntu-16.04-desktop-amd64.iso
-##  三、安装Pythom3，pip3，及pyCharm Community
-* Ubuntu自身装有python3.4.3，可以打开终端输入python3查看是否有安装。
-* pip是python的包管理工具，可以通过输入
-~$ sudo apt-get install python3-pip
-输入pip3 -V检查是否安装成功
-二、安装JDK
-3. 安装JDK
-首先查了一下Ubuntu12.04是否支持JDK8，发现还是支持的。那就放心安装吧。
-参照【3】的方法，通过设置源仓库的方式安装。（如果想手动安装，请参考【5】【6】）
-Important: This PPA supports Ubuntu 14.04, 13.10, 12.04 and 10.04 as well as the corresponding Linux Mint versions. Ubuntu 13.04 and 12.10 are no longer supported by Canonical
-（1）返回到Home目录：“~”，然后依次执行一下几条command
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer
-
-安装过程中会跳出Oracle license对话框，选择接受就是了。
-（2）安装完成后，运行"java -version"或者"javac -version"查看是否安装成功。如果得到类似如下的输出，表明安装成功了。
-$ java -version
-java version "1.8.0_20"
-Java(TM) SE Runtime Environment (build 1.8.0_20-b26)
-Java HotSpot(TM) 64-Bit Server VM (build 25.20-b23, mixed mode)
-$ javac -version
-javac 1.8.0_20
-
-（3） 在【3】中说道，如果想automatically set up the Java 8 environment variables，可以使用下面的command：
-"http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html"
-"http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html"
-
-sudo apt-get install oracle-java8-set-default
+##  三、安装Python，pip，及pyCharm Community
+* Ubuntu自身装有Python 2.7.12，可以打开终端输入python2查看是否有安装。
+* pip是python的包管理工具，Python 2.7默认带有pip 8.1.1 也可以通过输入
+~$ sudo apt-get install python-pip
+输入pip -V检查是否安装成功
 
 我使用该command后，在Terminal中运行 echo $JAVA_HOME，没有任何输出。看来是没起什么作用。有可能是在一开始配置完repository后，安装时使用该条命令，可以以后尝试一下。
 UPDATED: 使用 sudo apt-get install oracle-java8-set-default，测试echo $JAVA_HOME，仍然是没有$JAVA_HOME环境变量的。还是需要手动设置。
