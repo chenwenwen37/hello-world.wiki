@@ -33,3 +33,10 @@
 > pip安装
 > 用pip逐个安装安装包文件，例如：pip 
 > 解决mysql-python安装时EnvironmentError：mysql_config not fount链接：www.cnblogs.com/xiazh/archive/2012/12/12/2814289.html
+
+### 六：安装node js和bower环境
+sudo apt-get install nodejs-legacy
+
+sudo apt-get install npm
+
+sudo npm install bower
