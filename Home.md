@@ -11,8 +11,7 @@
 输入pip -V检查是否安装成功
 * 安装PyCharm
 [链接：](https://zhidao.baidu.com/question/1948839672470397308)cd到Downloads/pycharm-community-3.4.1/bin/目录，执行./pycharm.sh。询问是否导入settings，选择不导入->OK.
-##  四、共享文件夹
-###  VMware共享文件夹
+##  四、VMware共享文件夹
 * 启动以后，单击VMware上面菜单栏中的虚拟机——VMware tool。
 * 右击VMware tool安装包，有一个解压的选项，单击——选择路径然后新建一个文件夹——解压即可。使用命令也很简单。
 * 安装VMware tool
@@ -27,9 +26,6 @@
 *  linux下读取文件
 1. 进入你的linux系统，打开你的computer中的磁盘。
 2. 选择mnt/hgfs，然后你就可以看到你刚刚共享的文件夹了，打开以后，文件夹中的文件就会出现在你面前的。 
-###  VirtualBox共享文件夹
-* VirtualBox内Linux系统怎样与Windows共享文件夹goto网址 http://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
-* virtualbox安装增强功能时【未能加载虚拟光盘】 goto网址 http://blog.csdn.net/binbinxyz/article/details/42785849
 ### 五、ubuntu 安装pycharm 
 > 链接：https://zhidao.baidu.com/question/1948839672470397308
 > 工程项目运行安装包：
@@ -37,19 +33,3 @@
 > pip安装
 > 用pip逐个安装安装包文件，例如：pip 
 > 解决mysql-python安装时EnvironmentError：mysql_config not fount链接：www.cnblogs.com/xiazh/archive/2012/12/12/2814289.html
-### 六、安装nanomsg
-1、https://github.com/nanomsg/nanomsg/releases
-tar zxf nanomsg-0.8-beta.tar.gz
-./configure
-make
-make check
-sudo make install
-sudo ldconfig
-### 七、安装
-https://github.com/tonysimpson/nanomsg-python
-https://github.com/tonysimpson/nanomsg-python.git
-### 八、安装
-https://github.com/google/protobuf/releases
-python setup.py build
-python setup.py test
-python setup.py install> 
