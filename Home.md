@@ -26,15 +26,7 @@ go to (https://www.jetbrains.com/pycharm/download/#section=linux) 选择communit
 *  linux下读取文件
 1. 进入你的linux系统，打开你的computer中的磁盘。
 2. 选择mnt/hgfs，然后你就可以看到你刚刚共享的文件夹了，打开以后，文件夹中的文件就会出现在你面前的。 
-### 五、ubuntu 安装pycharm 
-> 链接：https://zhidao.baidu.com/question/1948839672470397308
-> 工程项目运行安装包：
-> cd到工程项目文件，例如~/code/web/执行命令sudo python setup.py develop命令
-> pip安装
-> 用pip逐个安装安装包文件，例如：pip 
-> 解决mysql-python安装时EnvironmentError：mysql_config not fount链接：www.cnblogs.com/xiazh/archive/2012/12/12/2814289.html
-
-### 六：安装node js和bower环境
+### 五：安装node js和bower环境
 sudo apt-get install nodejs-legacy
 
 sudo apt-get install npm
