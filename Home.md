@@ -74,6 +74,7 @@ Icon=/XXX/pycharm-community-3.4.1/bin/pycharm.png
 Terminal=pycharm
 Categories=Pycharm;
 ### 四、共享文件夹
+## VMware共享文件夹
 * 启动以后，单击VMware上面菜单栏中的虚拟机——VMware tool。
 * 右击VMware tool安装包，有一个解压的选项，单击——选择路径然后新建一个文件夹——解压即可。使用命令也很简单。
 * 安装VMware tool
@@ -88,7 +89,7 @@ Categories=Pycharm;
 *  linux下读取文件
 1. 进入你的linux系统，打开你的computer中的磁盘。
 2. 选择mnt/hgfs，然后你就可以看到你刚刚共享的文件夹了，打开以后，文件夹中的文件就会出现在你面前的。 
-
+## VirtualBox共享文件夹
 * VirtualBox内Linux系统怎样与Windows共享文件夹goto网址 http://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
 * virtualbox安装增强功能时【未能加载虚拟光盘】 goto网址 http://blog.csdn.net/binbinxyz/article/details/42785849
 ### 五、ubuntu 安装pycharm 
