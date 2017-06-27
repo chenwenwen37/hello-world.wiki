@@ -1,10 +1,9 @@
 # 项目环境配置说明：
 ### 一、虚拟机安装
-VMware安装包下载地址：http://www.vmware.com/products/workstation/workstation-evaluation.html
+* VMware安装包下载地址：http://www.vmware.com/products/workstation/workstation-evaluation.html
+
 ### 二、ubuntu安装
 * ubuntu安装包下载地址：http://releases.ubuntu.com/16.04.1/下载ubuntu-16.04-desktop-amd64.iso
-* VirtualBox内Linux系统怎样与Windows共享文件夹goto网址 http://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
-* virtualbox安装增强功能时【未能加载虚拟光盘】 goto网址 http://blog.csdn.net/binbinxyz/article/details/42785849
 ### 三、安装Pythom3，pip3，及pyCharm Community
 * Ubuntu自身装有python3.4.3，可以打开终端输入python3查看是否有安装。
 * pip是python的包管理工具，可以通过输入
@@ -89,6 +88,9 @@ Categories=Pycharm;
 *  linux下读取文件
 1. 进入你的linux系统，打开你的computer中的磁盘。
 2. 选择mnt/hgfs，然后你就可以看到你刚刚共享的文件夹了，打开以后，文件夹中的文件就会出现在你面前的。 
+
+* VirtualBox内Linux系统怎样与Windows共享文件夹goto网址 http://jingyan.baidu.com/article/2fb0ba40541a5900f2ec5f07.html
+* virtualbox安装增强功能时【未能加载虚拟光盘】 goto网址 http://blog.csdn.net/binbinxyz/article/details/42785849
 ### 五、ubuntu 安装pycharm 
 > 链接：https://zhidao.baidu.com/question/1948839672470397308
 > 工程项目运行安装包：
