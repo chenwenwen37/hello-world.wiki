@@ -1,4 +1,4 @@
-Angular && Vue
+# Angular && Vue
 Vue 的一些语法和 Angular 的很相似（例如 v-if vs ng-if）。据Vue开发者说因为 Angular 是 Vue 早期开发的灵感来源。然而，Augular 中存在的许多问题，在 Vue 中已经得到解决
 复杂性
 在 API 与设计两方面上 Vue.js 都比 Angular 1 简单得多，因此你可以快速地掌握它的全部特性并投入开发。
